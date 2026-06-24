@@ -1,0 +1,8 @@
+{
+  "name": "Cafe Creamoholic",
+  "description": "24-Hour Cafe & Restaurant in Kudasan, Gandhinagar serving North Indian, Continental, Chinese, Fast Food, and amazing Shakes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

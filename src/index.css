@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  
+  --color-primary: #473428;
+  --color-primary-light: #5C4334;
+  --color-primary-dark: #2D2019;
+  
+  --color-latte: #C9A57D;
+  --color-cappuccino: #B8865A;
+  --color-mocha: #8C6247;
+  
+  --color-cream: #F8F4EE;
+  --color-vanilla: #F4EFE8;
+  --color-milk: #FFFDF9;
+  
+  --color-sand: #E9E2D8;
+  --color-beige: #DCCFC1;
+  --color-stone: #B8AA9A;
+  
+  --color-heading: #2D2019;
+  --color-body: #5F534A;
+  --color-muted: #8A7D73;
+  
+  --color-accent-color: #C67B3D;
+  --color-accent-hover: #D88F4F;
+  --color-gold: #D8B26E;
+  
+  --radius-custom: 32px;
+  --radius-pill: 999px;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #F8F4EE;
+}
+::-webkit-scrollbar-thumb {
+  background: #DCCFC1;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B8AA9A;
+}
+
+/* Base Body Styles */
+body {
+  background-color: #FFFDF9;
+  color: #5F534A;
+  font-family: "Inter", sans-serif;
+  overflow-x: hidden;
+}
+
+/* Interactive custom styles */
+.text-stroke {
+  -webkit-text-stroke: 1px rgba(71, 52, 40, 0.2);
+  color: transparent;
+}
+
+.coffee-gradient {
+  background: linear-gradient(135deg, #473428 0%, #2D2019 100%);
+}
+
+.cream-gradient {
+  background: linear-gradient(180deg, #FFFDF9 0%, #F8F4EE 100%);
+}
+
+/* Scroll snap or smooth behavior */
+html {
+  scroll-behavior: smooth;
+}
